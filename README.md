@@ -1,36 +1,45 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Huzefa Bagwan - Premium Cyberpunk Portfolio
 
-## Getting Started
+A highly optimized, production-ready portfolio built with Next.js 15, Tailwind CSS, Framer Motion, and React Three Fiber.
 
-First, run the development server:
+## ✨ Features Included
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- 🎨 **Premium Cyberpunk Design**: Neon glow, glassmorphism, and deep dark backgrounds.
+- 🎬 **Smooth Animations**: High-performance framer-motion transitions and scroll effects.
+- 🌌 **3D Hero Section**: Interactive React Three Fiber rendering.
+- 📱 **Fully Responsive**: Optimized for desktop, tablet, and mobile viewing.
+- ⚡ **Next.js App Router**: Lightning-fast page loads and server-side rendering capabilities.
+- 🛠️ **Easy Configuration**: All text and user data centralized in a single file (`lib/constants.ts`).
+
+## 📁 File Structure
+
+```text
+huzefa-portfolio/
+├── 📂 public/              # Static assets (images, icons)
+├── 📂 src/
+│   ├── 📂 app/             # Next.js App Router (pages, layout, globals.css)
+│   ├── 📂 components/      # React UI Components
+│   │   ├── About.tsx
+│   │   ├── Contact.tsx
+│   │   ├── Education.tsx
+│   │   ├── Hero.tsx
+│   │   ├── Projects.tsx
+│   │   └── Skills.tsx
+│   └── 📂 lib/             # Utilities and Constants
+│       └── constants.ts    # YOUR DATA HERE
+├── 📖 SETUP.md             # Local setup guide
+├── 📖 QUICK_START.md       # 5-minute customization guide
+├── 📖 DEPLOYMENT.md        # Deployment guide (Vercel, Netlify)
+└── 📖 PROJECT_SUMMARY.md   # Architectural overview
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🚀 Commands
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+- `npm run dev` - Starts the local development server.
+- `npm run build` - Builds the application for production.
+- `npm run start` - Starts a Next.js production server.
+- `npm run lint` - Runs ESLint to check for code quality.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🎨 Customization
 
-## Learn More
-
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+Please refer to `QUICK_START.md` for a quick guide on customizing the data, and `SETUP.md` for full local environment instructions.
